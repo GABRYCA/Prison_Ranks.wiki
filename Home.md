@@ -38,7 +38,7 @@ Command needed to open the GUI showing the list of prestiges, the usage it's /pr
 
 ### Config parameters:
 *  `Settings:` 
-*    `Prestiges-enabled: true` Be default on true, you can set it to false to disable prestiges
+*    `Prestiges-enabled: true` By default on true, you can set it to false to disable prestiges
 *    `Fireworks-rankup: true` > TO DO
 *    `Ranks-GUI-Permission: false` Set it to TRUE to Enable the permission to open the GUI /ranks, by default it's FALSE so you don't need any permission to open it
 *    `Prestiges-GUI-Permission: false` Set it to TRUE to Enable the permission to open the GUI /prestiges, by default it's FALSE so you don't need any permission to open it
