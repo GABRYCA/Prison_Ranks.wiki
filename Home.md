@@ -62,4 +62,4 @@ Command needed to open the GUI showing the list of prestiges, the usage it's /pr
 ### Permissions:
 * Permission for /Ranks (can be enabled or disabled in the config, by default it's false Ranks-GUI-Permission: false): "PrisonRanks.Ranks"
 * Permission for /Prestiges (Can be enabled or disabled in the config, by default it's false   Prestiges-GUI-Permission: false): "PrisonRanks.Prestiges"
-* Admin-Management: "PrisonRanks.Admin" > TO DO
+* Admin-Management: "PrisonRanks.Admin"
