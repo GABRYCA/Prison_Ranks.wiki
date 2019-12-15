@@ -18,10 +18,20 @@ Command needed to add a command to execute when the player prestige to that pres
 /addprestigecommand <Prestige> <Command>
 *   ## DelRank:
 Command needed to delete a rank from the config, the usage it's /delrank <Rank>
-*   ## DelRankupCommand: > TO DO
+*   ## DelRankupCommand: Added in 0.2
+Command needed to delete a rankup command from a rank, the usage it's a bit more complicated than others commands, but here's how to use it:
+First step, do the command /delrankupcommand <rank> to see a list of commands of the rank with their ID, it should look like this:
+[1 <--ID] <command>
+[2 <--ID] <command>
+Now, if you want to delete the first command, do /delrankupcommand <rank> <1>, instead for the second /delrankupcommand <rank> <2>, just replace the number with the ID in the [x].
 *   ## DelPrestige:
 Command needed to delete a Prestige from the config, the usage it's /delprestige <Prestige>
-*   ## DelPrestigeCommand: > TO DO
+*   ## DelPrestigeCommand: > Added in 0.2
+Command needed to delete a prestige command from a prestige, the usage it's a bit more complicated than others commands, but here's how to use it:
+First step, do the command /delprestigecommand <prestige> to see a list of commands of the rank with their ID, it should look like this:
+[1 <--ID] <command>
+[2 <--ID] <command>
+Now, if you want to delete the first command, do /delprestigecommand <prestige> <1>, instead for the second /delprestigecommand <prestige> <2>, just replace the number with the ID in the [x].
 *   ## ChangeRankPrefix:
 Command needed to change a rank prefix, the usage it's /changerankprefix <Rank> <NewPrefix>
 *   ## ChangeRankPrice:
