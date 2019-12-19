@@ -44,6 +44,10 @@ Command needed to change a prestige price, the usage it's /changeprestigeprice <
 Command needed to open the GUI showing the list of ranks, the usage it's /ranks
 *   ## Prestiges:
 Command needed to open the GUI showing the list of prestiges, the usage it's /prestiges
+*   ## ResetPlayerPrestige:
+Command needed to reset a player prestige to the default one, usage: /resetplayerprestige <Name>, WARNING! IT COULDN'T WORK SOMETIMES
+*   ## ResetPlayerRank:
+Command needed to reset a player rank to the default one, usage: /ResetPlayerRank <Name>, WARNING! IT COULDN'T WORK SOMETIMES
 *   ## RanksManager: > TO DO
 
 ### Config parameters:
