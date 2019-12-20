@@ -32,9 +32,9 @@ First step, do the command /delprestigecommand prestige to see a list of command
 [1 <--ID] <command>
 [2 <--ID] <command>
 Now, if you want to delete the first command, do /delprestigecommand prestige <1>, instead for the second /delprestigecommand prestige <2>, just replace the number with the ID in the [x].
-*   ## ChangeRankPrefix:
+*   ## ChangeRankPrefix: 
 Command needed to change a rank prefix, the usage it's /changerankprefix <Rank> <NewPrefix>
-*   ## ChangeRankPrice:
+*   ## ChangeRankPrice: 
 Command needed to change a rank price, the usage it's /changerankprice <Rank> <NewPrice>
 *   ## ChangePrestigePrefix:
 Command needed to change a prestige prefix, the usage it's /changeprestigeprefix <Rank> <NewPrefix>
@@ -44,14 +44,18 @@ Command needed to change a prestige price, the usage it's /changeprestigeprice <
 Command needed to open the GUI showing the list of ranks, the usage it's /ranks
 *   ## Prestiges:
 Command needed to open the GUI showing the list of prestiges, the usage it's /prestiges
-*   ## ResetPlayerPrestige:
+*   ## ResetPlayerPrestige: > Added in 0.2
 Command needed to reset a player prestige to the default one, usage: /resetplayerprestige <Name>, WARNING! IT COULDN'T WORK SOMETIMES
-*   ## ResetPlayerRank:
+*   ## ResetPlayerRank: > Added in 0.2
 Command needed to reset a player rank to the default one, usage: /ResetPlayerRank <Name>, WARNING! IT COULDN'T WORK SOMETIMES
-*   ## ChangePlayerPrestige:
+*   ## ChangePlayerPrestige: > Added in 0.2
 Command needed to change a player prestige to another, usage: /changeplayerprestige <PlayerName> <RankNumber>, WARNING! IT COULDN'T WORK SOMETIMES
-*   ## ChangePlayerRank:
+*   ## ChangePlayerRank: > Added in 0.2
 Command needed to change a player rank to another, usage: /ChangePlayerRank <PlayerName> <RankNumber>, WARNING! IT COULDN'T WORK SOMETIMES
+*   ## PrestigeInfo: > Added in 0.3
+Command needed to see info about a prestige, usage /prestigeinfo <Prestige>
+*   ## RankInfo: > Added in 0.3
+Command needed to see info about a rank, usage /rankinfo <Rank>
 *   ## RanksManager: > TO DO
 
 ### Config parameters:
