@@ -56,6 +56,10 @@ Command needed to change a player rank to another, usage: /ChangePlayerRank <Pla
 Command needed to see info about a prestige, usage /prestigeinfo <Prestige>
 *   ## RankInfo: > Added in 0.3
 Command needed to see info about a rank, usage /rankinfo <Rank>
+*   ## AddMultiplier: > Added in 0.3
+Add a multiplier to a prestige, usage /AddMultiplier <Prestige> <Multiplier>, what's a multiplier? A multiplier it's that "added price" to a rank, normally on many servers, after you did a prestige the next ranks will be more expensive than before the prestige, the extra price it's the multiple.
+*   ## DelMultiplier: > Added in 0.3
+Remove a multiplier from a prestige, usage /DelMultiplier <Prestige>
 *   ## RanksManager: > TO DO
 
 ### Config parameters:
