@@ -8,58 +8,58 @@ Command needed to **rankup**
 *   ## Prestige:
 Command needed to **prestige**
 *   ## AddRank:
-Command needed to add a rank to the config, the usage it's /addrank <Rank> <Prefix> <Price>
+Command needed to add a rank to the config, the usage it's /addrank Rank Prefix Price
 *   ## AddRankupCommand:
-Command needed to add a command to execute when the player rankup to that rank, the usage it's /addrankupcommand <Rank> <Command>
+Command needed to add a command to execute when the player rankup to that rank, the usage it's /addrankupcommand Rank Command
 *   ## AddPrestige:
-Command needed to add a prestige to the config, the usage it's /addprestige <Prestige> <Prefix> <Price>
+Command needed to add a prestige to the config, the usage it's /addprestige Prestige Prefix Price
 *   ## AddPrestigeCommand:
 Command needed to add a command to execute when the player prestige to that prestige, the usage it's
-/addprestigecommand <Prestige> <Command>
+/addprestigecommand Prestige Command
 *   ## DelRank:
-Command needed to delete a rank from the config, the usage it's /delrank <Rank>
+Command needed to delete a rank from the config, the usage it's /delrank Rank
 *   ## DelRankupCommand: Added in 0.2
 Command needed to delete a rankup command from a rank, the usage it's a bit more complicated than others commands, but here's how to use it:
 First step, do the command /delrankupcommand RankName to see a list of commands of the rank with their ID, it should look like this:
 [1 <--ID] <command>
 [2 <--ID] <command>
-Now, if you want to delete the first command, do /delrankupcommand RankName <1>, instead for the second /delrankupcommand RankName <2>, just replace the number with the ID in the [x].
+Now, if you want to delete the first command, do /delrankupcommand RankName 1, instead for the second /delrankupcommand RankName 2, just replace the number with the ID in the [x].
 *   ## DelPrestige:
-Command needed to delete a Prestige from the config, the usage it's /delprestige <Prestige>
+Command needed to delete a Prestige from the config, the usage it's /delprestige Prestige
 *   ## DelPrestigeCommand: > Added in 0.2
 Command needed to delete a prestige command from a prestige, the usage it's a bit more complicated than others commands, but here's how to use it:
 First step, do the command /delprestigecommand prestige to see a list of commands of the rank with their ID, it should look like this:
 [1 <--ID] <command>
 [2 <--ID] <command>
-Now, if you want to delete the first command, do /delprestigecommand prestige <1>, instead for the second /delprestigecommand prestige <2>, just replace the number with the ID in the [x].
+Now, if you want to delete the first command, do /delprestigecommand prestige 1, instead for the second /delprestigecommand prestige 2, just replace the number with the ID in the [x].
 *   ## ChangeRankPrefix: 
-Command needed to change a rank prefix, the usage it's /changerankprefix <Rank> <NewPrefix>
+Command needed to change a rank prefix, the usage it's /changerankprefix Rank NewPrefix
 *   ## ChangeRankPrice: 
-Command needed to change a rank price, the usage it's /changerankprice <Rank> <NewPrice>
+Command needed to change a rank price, the usage it's /changerankprice Rank NewPrice
 *   ## ChangePrestigePrefix:
-Command needed to change a prestige prefix, the usage it's /changeprestigeprefix <Rank> <NewPrefix>
+Command needed to change a prestige prefix, the usage it's /changeprestigeprefix Rank NewPrefix
 *   ## ChangePrestigePrice:
-Command needed to change a prestige price, the usage it's /changeprestigeprice <Rank> <NewPrice>
+Command needed to change a prestige price, the usage it's /changeprestigeprice Rank NewPrice
 *   ## Ranks:
 Command needed to open the GUI showing the list of ranks, the usage it's /ranks
 *   ## Prestiges:
 Command needed to open the GUI showing the list of prestiges, the usage it's /prestiges
 *   ## ResetPlayerPrestige: > Added in 0.2
-Command needed to reset a player prestige to the default one, usage: /resetplayerprestige <Name>, WARNING! IT COULDN'T WORK SOMETIMES
+Command needed to reset a player prestige to the default one, usage: /resetplayerprestige Name, WARNING! IT COULDN'T WORK SOMETIMES
 *   ## ResetPlayerRank: > Added in 0.2
-Command needed to reset a player rank to the default one, usage: /ResetPlayerRank <Name>, WARNING! IT COULDN'T WORK SOMETIMES
+Command needed to reset a player rank to the default one, usage: /ResetPlayerRank Name, WARNING! IT COULDN'T WORK SOMETIMES
 *   ## ChangePlayerPrestige: > Added in 0.2
-Command needed to change a player prestige to another, usage: /changeplayerprestige <PlayerName> <RankNumber>, WARNING! IT COULDN'T WORK SOMETIMES
+Command needed to change a player prestige to another, usage: /changeplayerprestige PlayerName RankNumber, WARNING! IT COULDN'T WORK SOMETIMES
 *   ## ChangePlayerRank: > Added in 0.2
-Command needed to change a player rank to another, usage: /ChangePlayerRank <PlayerName> <RankNumber>, WARNING! IT COULDN'T WORK SOMETIMES
+Command needed to change a player rank to another, usage: /ChangePlayerRank PlayerName RankNumber, WARNING! IT COULDN'T WORK SOMETIMES
 *   ## PrestigeInfo: > Added in 0.3
-Command needed to see info about a prestige, usage /prestigeinfo <Prestige>
+Command needed to see info about a prestige, usage /prestigeinfo Prestige
 *   ## RankInfo: > Added in 0.3
-Command needed to see info about a rank, usage /rankinfo <Rank>
+Command needed to see info about a rank, usage /rankinfo Rank
 *   ## AddMultiplier: > Added in 0.3
-Add a multiplier to a prestige, usage /AddMultiplier <Prestige> <Multiplier>, what's a multiplier? A multiplier it's that "added price" to a rank, normally on many servers, after you did a prestige the next ranks will be more expensive than before the prestige, the extra price it's the multiple.
+Add a multiplier to a prestige, usage /AddMultiplier Prestige Multiplier, what's a multiplier? A multiplier it's that "added price" to a rank, normally on many servers, after you did a prestige the next ranks will be more expensive than before the prestige, the extra price it's the multiple.
 *   ## DelMultiplier: > Added in 0.3
-Remove a multiplier from a prestige, usage /DelMultiplier <Prestige>
+Remove a multiplier from a prestige, usage /DelMultiplier Prestige
 *   ## RanksManager: > TO DO
 
 ### Config parameters:
