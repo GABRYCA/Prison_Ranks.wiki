@@ -85,5 +85,8 @@ Remove a multiplier from a prestige, usage /PrisonRanks DelMultiplier Prestige
 * - %prisonranks_nextrank%
 * - %prisonranks_currentprestige%
 * - %prisonranks_nextprestige%
+* - %prisonranks_multiplier% > added in 0.7
+* - %prisonranks_nextrankprice% > added in 0.7
+* - %prisonranks_nextprestigeprice% > added in 0.7
 
 **# If you still in need of info or anything else, first check here again and then join my discord server and ask for help, i'll do my best to fix the issue, discord https://www.discord.io/GABRYCA**
