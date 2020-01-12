@@ -80,5 +80,10 @@ Remove a multiplier from a prestige, usage /PrisonRanks DelMultiplier Prestige
 * Permission for /Prestiges (Can be enabled or disabled in the config, by default it's false   Prestiges-GUI-Permission: false): "PrisonRanks.Prestiges"
 * Admin-Management: "PrisonRanks.Admin"
 
+# This plugin supports PlaceholderAPI, placeholders:
+* - %prisonranks_currentrank%
+* - %prisonranks_nextrank%
+* - %prisonranks_currentprestige%
+* - %prisonranks_nextprestige%
 
 **# If you still in need of info or anything else, first check here again and then join my discord server and ask for help, i'll do my best to fix the issue, discord https://www.discord.io/GABRYCA**
