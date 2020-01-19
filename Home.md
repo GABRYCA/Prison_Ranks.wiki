@@ -65,7 +65,7 @@ Remove a multiplier from a prestige, usage /PrisonRanks DelMultiplier Prestige
 ### Config parameters:
 *  `Settings:` 
 *    `Prestiges-enabled: true` By default on true, you can set it to false to disable prestiges
-*    `Fireworks-rankup: true` > TO DO
+*    `Fireworks-rankup: true` > Added in 0.5
 *    `Ranks-GUI-Permission: false` Set it to TRUE to Enable the permission to open the GUI /ranks, by default it's FALSE so you don't need any permission to open it
 *    `Prestiges-GUI-Permission: false` Set it to TRUE to Enable the permission to open the GUI /prestiges, by default it's FALSE so you don't need any permission to open it
 *    `Default-Rank-Material: "TRIPWIRE_HOOK"` Change the material of a reached rank in the GUI
@@ -74,6 +74,7 @@ Remove a multiplier from a prestige, usage /PrisonRanks DelMultiplier Prestige
 *    `Default-NotReachedPrestige-Material: "REDSTONE_BLOCK"` Change the material of an unreached prestige in the GUI
 *    `Rankup-Broadcast: true` Enable or disable the broadcast message to all the server when a player rankup, by default it's true
 *    `Prestige-Broadcast: true` Enable or disable the broadcast message to all the server when a player prestige, by default it's true
+*    `Currency-Symbol: "$"` > Added in 0.7
 
 ### Permissions:
 * Permission for /Ranks (can be enabled or disabled in the config, by default it's false Ranks-GUI-Permission: false): "PrisonRanks.Ranks"
